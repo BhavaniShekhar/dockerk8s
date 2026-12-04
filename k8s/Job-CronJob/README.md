@@ -1,4 +1,4 @@
-##Create your first Kubernetes Job
+## Create your first Kubernetes Job
 
 Apply the manifest:
 ```bash
@@ -18,7 +18,7 @@ Check the execution logs:
 ```bash
 kubectl logs job/hello-job
 ```
-##Parallel Job: Process 10 tasks
+## Parallel Job: Process 10 tasks
 
 Apply the manifest:
 ```bash
@@ -34,7 +34,7 @@ kubectl get job parallel-task
 ```
 Kubernetes will attempt to achieve 10 successful completions while allowing up to three active Pods at a time.
 
-##CronJob Creation
+## CronJob Creation
 
 Let's create a CronJob that generates a report every day at 2 AM Indian Standard Time.
 
@@ -54,7 +54,7 @@ kubectl describe cronjob daily-report
 ```
 The next scheduled execution will occur at 2 AM Asia/Kolkata time.
 
-##Suspend and resume a CronJob
+## Suspend and resume a CronJob
 
 There may be situations where you need to temporarily stop scheduled executions.
 
